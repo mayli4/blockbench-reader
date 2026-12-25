@@ -9,6 +9,8 @@
 
     <ItemGroup>
       <ProjectReference Include="..\BlockbenchReader\BlockbenchReader.csproj" />
+      <None Include="sample.bbmodel" CopyToOutputDirectory="PreserveNewest" />
+      <None Include="skin.png" CopyToOutputDirectory="PreserveNewest" />
     </ItemGroup>
 
 </Project>
